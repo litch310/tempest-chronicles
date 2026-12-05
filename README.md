@@ -8,9 +8,10 @@ rivals — against the computer or against friends.
 | Platform | File | Notes |
 |----------|------|-------|
 | **Windows** (64-bit) | `TempestChronicles-Windows.zip` | No install. Unzip it, open the `TempestChronicles` folder and double-click `TempestChronicles.exe`. |
-| **Android** (64-bit / arm64) | `TempestChronicles.apk` | Sideload it (see below). |
 
-Grab the files from the [**latest release**](../../releases/latest).
+The Android version is on Google Play.
+
+Grab the file from the [**latest release**](../../releases/latest).
 
 ## The game
 
@@ -22,21 +23,9 @@ Grab the files from the [**latest release**](../../releases/latest).
 - **Thirteen battlefields** to fight over: frozen rivers, grasslands, deserts, islands and open sea.
 - **A living battlefield** — grass bends under marching feet, snow takes footprints, and fords ripple and splash.
 
-Select units with the mouse (tap and drag on Android) and give orders from the command card; each
+Select units with the mouse and give orders from the command card; each
 order has a hotkey.
-
-## Installing the Android APK
-
-Android blocks apps from outside the Play Store by default, so:
-
-1. Copy `TempestChronicles.apk` to your phone (or download it there).
-2. Open it with a file manager.
-3. When Android warns about an unknown app, allow installing from this source, then tap **Install**.
-
-If the new version won't install over an older one, uninstall the old version first.
-
-Needs a 64-bit (arm64) Android device, which covers essentially all phones from the last several years.
 
 ## Version
 
-**0.7.3** — the Grasping Horror's health bar shows its real health, siege giants and heroes no longer take over siege machines, and soldiers left behind a house walk round it to the fight. **0.7.2** — your troops always see the ground round them: soldiers who fall behind or get cut off no longer walk blind under the fog. **0.7.1** — send your soldiers after enemy workers, archers who hold the line, sharp menus at every Render resolution, round stones on phones, and a new crossed swords icon. **0.7.0** — victory and defeat screens with their own opening for each faction and your battle stats, a new rule (lose all your halls and you fall after 20 seconds), keep watching an online match after you fall, volume sliders, and lighter on memory. **0.6.9** — a dark fantasy battle HUD with blood-red banners, iron and vellum, new emblems on the main menu's mode banners, and a new war horn for Rally. **0.6.8** — the Vanguard Swordsman rebuilt as a shield knight, sharper soldiers, ranked notice boards with their own sounds, and settlers who join the camp at once. **0.6.7** — long matches no longer get laggier the longer you play, offline and online. **0.6.6** — smoother online battles, and the joining player sees what the host sees. **0.6.5** — phones join online without frozen or doubled peasants, and less lag. **0.6.4** — tap an icon to read what it does. **0.6.3** — 60 fps on phones, Vulkan or OpenGL on phone and PC. **0.6.2** — crash logs you can copy from Settings and send us. **0.6.1** — online fixes and phones start on OpenGL. **0.6** — the Tide Bringers, online Blood Feud on our own server, food you can watch being made, and our own soundtrack. Campaign mode is on the way.
+**0.7.4** — a Privacy policy button in Settings, online rooms that clear properly when you leave, and the real version on the title screen. **0.7.3** — the Grasping Horror's health bar shows its real health, siege giants and heroes no longer take over siege machines, and soldiers left behind a house walk round it to the fight. **0.7.2** — your troops always see the ground round them: soldiers who fall behind or get cut off no longer walk blind under the fog. **0.7.1** — send your soldiers after enemy workers, archers who hold the line, sharp menus at every Render resolution, round stones on phones, and a new crossed swords icon. **0.7.0** — victory and defeat screens with their own opening for each faction and your battle stats, a new rule (lose all your halls and you fall after 20 seconds), keep watching an online match after you fall, volume sliders, and lighter on memory. **0.6.9** — a dark fantasy battle HUD with blood-red banners, iron and vellum, new emblems on the main menu's mode banners, and a new war horn for Rally. **0.6.8** — the Vanguard Swordsman rebuilt as a shield knight, sharper soldiers, ranked notice boards with their own sounds, and settlers who join the camp at once. **0.6.7** — long matches no longer get laggier the longer you play, offline and online. **0.6.6** — smoother online battles, and the joining player sees what the host sees. **0.6.5** — phones join online without frozen or doubled peasants, and less lag. **0.6.4** — tap an icon to read what it does. **0.6.3** — 60 fps on phones, Vulkan or OpenGL on phone and PC. **0.6.2** — crash logs you can copy from Settings and send us. **0.6.1** — online fixes and phones start on OpenGL. **0.6** — the Tide Bringers, online Blood Feud on our own server, food you can watch being made, and our own soundtrack. Campaign mode is on the way.
